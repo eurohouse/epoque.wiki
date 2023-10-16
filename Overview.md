@@ -1,15 +1,22 @@
-## Le Grand Tour
+## La Belle Époque
 
 A premium quality, aesthetic wallpapers for every moment of your life. Brought on to you by Eurohouse.
 
-### Recorded History
+### Fin de Siècle
 
-The wallpaper collection contains only high-quality, realistic 4K UHD images with warm color palette. This collection is introduced with wallpapers from all around the world. This collection contains images of historical events introduced in art masterpieces.
+The wallpaper collection contains only high-quality, realistic 4K UHD images with cool color palette. This collection is generally introduced with European wallpapers. The collection is introduced with coloured high-definition wallpapers.
 
-![Collage](https://github.com/eurohouse/kunste/blob/main/kunste.collage.png?raw=true)
+![Collage](https://github.com/eurohouse/baron/blob/main/baron.collage.png?raw=true)
 
-### Let's Groove Tonight
+### Scramble For Africa
 
-The wallpaper collection contains only high-quality, realistic 4K UHD images with warm color palette. This collection is introduced with wallpapers from all around the world. This collection contains colourful images and live wallpapers.
+The wallpaper collection contains only high-quality, realistic 4K UHD images with cool color palette. This collection is generally introduced with European wallpapers. The collection is introduced with historical black and white photos, drawings and gravures.
 
-![Collage](https://github.com/eurohouse/mason/blob/main/mason.collage.png?raw=true)
+![Collage](https://github.com/eurohouse/cachet/blob/main/cachet.collage.png?raw=true)
+
+### Victorian Era
+
+The wallpaper collection contains only high-quality, realistic 4K UHD images with cool color palette. This collection is generally introduced with European wallpapers. The collection is introduced with coloured high-definition wallpapers, historical black and white photos and gravures.
+
+![Collage](https://github.com/eurohouse/epoque/blob/main/epoque.collage.png?raw=true)
+
