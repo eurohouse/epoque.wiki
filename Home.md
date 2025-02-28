@@ -6,11 +6,9 @@ A premium quality, aesthetic wallpapers for every moment of your life.
 
 ## Eurohouse La Belle Époque Collection
 
-### Composition
-
 The first series in this collection consists of the artworks of Parisian salon artist, Jean Béraud. The following series are set in the day of the Coronation of Queen Victoria, the event that took place on Thursday, 28 June 1838 in England. Some other historical events depicted in these series, such as the Berlin Congress, with Otto von Bismarck and Kaiser Wilhelm II as important historical figures during these events. The series were enhanced by some situative depictions of European nobility in various times of the day.
 
-### Alexandre Pouchkine's Eugène Onéguine
+## Alexandre Pouchkine's Eugène Onéguine
 
 The last series in this collection tells the story of the Alexandre Pouchkine hero, Eugène Onéguine, a high society frequenter who was partying with the members of European aristocracy night away. When the party was coming to end, the members of nobility have prepared a carriage for Onéguine and escorted him with other members to the village mansion of well-off French baron. They have dedicated a room for him while the members of aristocracy discussed further plans. A hour later, they have gone doing their job, leaving Onéguine at mansion.
 
