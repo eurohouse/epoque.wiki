@@ -1,8 +1,8 @@
-## Eurohouse Wallpaper Collection
+# Eurohouse Wallpaper Collection
 
 ![Collage](https://github.com/eurohouse/epoque/blob/main/epoque.collage.png?raw=true)
 
-### Composition
+## Composition
 
 The first series in this collection consists of the artworks of Parisian salon artist, Jean Béraud. The following series are set in the day of the Coronation of Queen Victoria, the event that took place on Thursday, 28 June 1838 in England. Some other historical events depicted in these series, such as the Berlin Congress, with Otto von Bismarck and Kaiser Wilhelm II as important historical figures during these events. The series were enhanced by some situative depictions of European nobility in various times of the day.
 
